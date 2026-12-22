@@ -394,33 +394,6 @@ export default function Home() {
           </div>
         </section>
 
-
-
-        {/* Social Proof Section */}
-        <section className="ios-section bg-primary-50 py-12 md:py-24" aria-label="What users say about Last Notes">
-          <div className="container-lg px-4 md:px-6">
-            <div className="text-center mb-12 md:mb-16">
-              <h2 className="text-3xl md:text-display-sm font-bold mb-6 text-balance">
-                Loved by
-                <span className="text-gradient"> coffee enthusiasts</span>
-              </h2>
-              <p className="text-lg md:text-xl text-secondary-600 max-w-2xl mx-auto text-balance">
-                TestFlight users are already logging their bags and brewing better.
-              </p>
-            </div>
-            <div className="grid md:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
-              <blockquote className="ios-card">
-                <p className="text-secondary-700 italic mb-4">&ldquo;Finally I can remember what I did when a cup turns out great. Game changer for dialing in new beans.&rdquo;</p>
-                <footer className="text-sm text-secondary-600">— James, home brewer</footer>
-              </blockquote>
-              <blockquote className="ios-card">
-                <p className="text-secondary-700 italic mb-4">&ldquo;The bag tracking is exactly what I needed. No more guessing which grind setting worked for that Ethiopian.&rdquo;</p>
-                <footer className="text-sm text-secondary-600">— Sarah, espresso dialer</footer>
-              </blockquote>
-            </div>
-          </div>
-        </section>
-
         {/* CTA Section */}
         <section className="ios-section bg-white py-12 md:py-24">
           <div className="container-sm text-center px-4 md:px-6">
