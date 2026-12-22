@@ -19,59 +19,74 @@ export default function Privacy() {
 
           <div className="prose prose-lg max-w-none">
             <p className="text-xl text-secondary-600 mb-8">
-              Last updated: {new Date().toLocaleDateString()}
+              Last updated: December 22, 2026
             </p>
 
             <section className="mb-12">
-              <h2 className="text-2xl font-semibold mb-4">Introduction</h2>
+              <h2 className="text-2xl font-semibold mb-4">The short version</h2>
               <p className="text-secondary-600">
-                Last Notes ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and share your information when you use our mobile application ("App").
+                Last Notes has no accounts, no ads and no tracking. Your coffee journal stays on your device, and we never receive it.
               </p>
             </section>
 
             <section className="mb-12">
-              <h2 className="text-2xl font-semibold mb-4">Information We Collect</h2>
-              <p className="text-secondary-600 mb-4">We collect the following types of information:</p>
+              <h2 className="text-2xl font-semibold mb-4">What the app stores on your device</h2>
               <ul className="list-disc pl-6 text-secondary-600">
-                <li>Coffee consumption data you input into the app</li>
-                <li>Usage statistics and app interaction data</li>
-                <li>Device information and identifiers</li>
+                <li><strong>Your journal</strong>: coffees, brews, cafe visits, gear, ratings, prices and notes</li>
+                <li><strong>Photos</strong> you take of coffees and cafe visits</li>
+                <li><strong>Cafes you log or save</strong>, including their name, address and map location</li>
+                <li><strong>Flavors and roasters you&apos;ve entered</strong>, so the app can suggest them again</li>
               </ul>
             </section>
 
             <section className="mb-12">
-              <h2 className="text-2xl font-semibold mb-4">How We Use Your Information</h2>
-              <p className="text-secondary-600 mb-4">We use your information to:</p>
+              <h2 className="text-2xl font-semibold mb-4">Permissions</h2>
+              <p className="text-secondary-600 mb-4">
+                You can change any of these in your device&apos;s Settings.
+              </p>
               <ul className="list-disc pl-6 text-secondary-600">
-                <li>Provide and improve our services</li>
-                <li>Generate insights and statistics about your coffee consumption</li>
-                <li>Send you important updates about the app</li>
-                <li>Respond to your support requests</li>
+                <li><strong>Camera</strong>: to take photos. Text on coffee bags is read on your device.</li>
+                <li><strong>Photos</strong>: to save a copy of your coffee bag photos to the Photos app. If you use iCloud Photos, Apple backs up that copy to your iCloud account.</li>
+                <li><strong>Location</strong>: to find cafes near you while you use the cafe screens. We don&apos;t keep a history of where you&apos;ve been, but a cafe you log or save is stored with its location.</li>
               </ul>
             </section>
 
             <section className="mb-12">
-              <h2 className="text-2xl font-semibold mb-4">Data Storage and Security</h2>
-              <p className="text-secondary-600">
-                We implement appropriate technical and organizational measures to protect your personal information against unauthorized or unlawful processing, accidental loss, destruction, or damage.
+              <h2 className="text-2xl font-semibold mb-4">What leaves your device</h2>
+              <ul className="list-disc pl-6 text-secondary-600">
+                <li><strong>Cafe searches and maps</strong> use Apple Maps. Apple receives your search and the area being searched, and handles them under Apple&apos;s privacy policy.</li>
+                <li><strong>Device backups</strong>: if you back up your device, for example with iCloud, your journal may be included.</li>
+                <li><strong>Anything you choose to share</strong>, such as a coffee card.</li>
+              </ul>
+              <p className="text-secondary-600 mt-4">
+                We don&apos;t sell or share your information, because we don&apos;t receive it. If you email us, we use your message only to reply.
               </p>
             </section>
 
             <section className="mb-12">
-              <h2 className="text-2xl font-semibold mb-4">Your Rights</h2>
-              <p className="text-secondary-600 mb-4">You have the right to:</p>
-              <ul className="list-disc pl-6 text-secondary-600">
-                <li>Access your personal information</li>
-                <li>Correct inaccurate information</li>
-                <li>Request deletion of your information</li>
-                <li>Object to processing of your information</li>
-              </ul>
+              <h2 className="text-2xl font-semibold mb-4">Deleting your data</h2>
+              <p className="text-secondary-600">
+                Delete individual entries in the app, or delete the app to remove everything it stores on your device. Copies in the Photos app and in device backups have to be deleted separately.
+              </p>
             </section>
 
             <section className="mb-12">
-              <h2 className="text-2xl font-semibold mb-4">Contact Us</h2>
+              <h2 className="text-2xl font-semibold mb-4">Children</h2>
               <p className="text-secondary-600">
-                If you have any questions about this Privacy Policy, please contact us at{' '}
+                Last Notes is not intended for children under 13.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="text-2xl font-semibold mb-4">Changes</h2>
+              <p className="text-secondary-600">
+                If this policy changes, we&apos;ll post the new version here and update the date above.
+              </p>
+            </section>
+
+            <section className="mb-12">
+              <h2 className="text-2xl font-semibold mb-4">Contact</h2>
+              <p className="text-secondary-600">
                 <a href="mailto:coffeeliteapp@gmail.com" className="text-primary-600 hover:text-primary-700">
                   coffeeliteapp@gmail.com
                 </a>
