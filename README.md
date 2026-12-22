@@ -1,6 +1,6 @@
-# CoffeeLite Website
+# Last Notes Website
 
-A beautiful landing page for the CoffeeLite iOS app, built with Next.js and Tailwind CSS.
+A beautiful landing page for the Last Notes iOS app, built with Next.js and Tailwind CSS.
 
 ## Getting Started
 

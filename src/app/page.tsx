@@ -13,9 +13,9 @@ export default function Home() {
   const [isHeroImageLoading, setIsHeroImageLoading] = useState(true);
   const [isFeatureImageLoading, setIsFeatureImageLoading] = useState(true);
   const images = [
-    { src: '/IMG_6412.png', alt: 'CoffeeLite Brewing Screen' },
-    { src: '/IMG_6413.png', alt: 'CoffeeLite Statistics Screen' },
-    { src: '/IMG_6414.png', alt: 'CoffeeLite Settings Screen' }
+    { src: '/IMG_6412.png', alt: 'Last Notes Brewing Screen' },
+    { src: '/IMG_6413.png', alt: 'Last Notes Statistics Screen' },
+    { src: '/IMG_6414.png', alt: 'Last Notes Settings Screen' }
   ];
 
   useEffect(() => {
@@ -30,7 +30,7 @@ export default function Home() {
     "@graph": [
       {
         "@type": "MobileApplication",
-        "name": "CoffeeLite",
+        "name": "Last Notes",
         "description": "Log each bag, track what works, and never lose a winning recipe again. Last Notes helps you record origins, brew parameters, and tasting notes so you can repeat your best cups.",
         "operatingSystem": "iOS",
         "applicationCategory": "LifestyleApplication",
@@ -57,7 +57,7 @@ export default function Home() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is CoffeeLite?",
+            "name": "What is Last Notes?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Last Notes is a coffee journal app that helps you log each bag, record brew parameters, and capture tasting notes—so you never lose a winning recipe again."
@@ -65,15 +65,15 @@ export default function Home() {
           },
           {
             "@type": "Question",
-            "name": "Is CoffeeLite free?",
+            "name": "Is Last Notes free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, CoffeeLite is currently available for free through TestFlight beta testing program."
+              "text": "Yes, Last Notes is free to download from the App Store."
             }
           },
           {
             "@type": "Question",
-            "name": "What features does CoffeeLite offer?",
+            "name": "What features does Last Notes offer?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Last Notes offers vision scanning to read bag labels from a photo, bag tracking (roaster, origin, process, variety, flavors, rating, price, roast date, photos), brew tracking for home and café with location, analytics (flavor profiles, roaster stats, brew history, origin map, price history), plus gear tracking, shareable cards, dark mode, and iCloud photo backup."
@@ -86,7 +86,7 @@ export default function Home() {
 
   const image = {
     src: '/coffee-journal-group.png',
-    alt: 'CoffeeLite app screens showing coffee journal entries, brewing details, and statistics'
+    alt: 'Last Notes app screens showing coffee journal entries, brewing details, and statistics'
   };
 
   return (
@@ -116,7 +116,7 @@ export default function Home() {
         {/* Hero Section */}
         <section 
           className="relative min-h-[90vh] flex items-center bg-primary-50 py-12 md:py-0"
-          aria-label="Introduction to CoffeeLite"
+          aria-label="Introduction to Last Notes"
         >
           <div className="container-lg relative z-10">
             <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
@@ -171,7 +171,7 @@ export default function Home() {
         {/* Features Section */}
         <section 
           className="ios-section bg-white py-12 md:py-24"
-          aria-label="CoffeeLite Features"
+          aria-label="Last Notes Features"
         >
           <div className="container-lg px-4 md:px-6">
             <div className="text-center mb-12 md:mb-16">
@@ -461,7 +461,7 @@ export default function Home() {
               </div>
               <div className="ios-card">
                 <h3 className="text-xl font-semibold mb-3">Is Last Notes free?</h3>
-                <p className="text-secondary-600">Yes, Last Notes is currently available for free through TestFlight beta testing.</p>
+                <p className="text-secondary-600">Yes, Last Notes is free to download from the App Store.</p>
               </div>
               <div className="ios-card">
                 <h3 className="text-xl font-semibold mb-3">What features does Last Notes offer?</h3>

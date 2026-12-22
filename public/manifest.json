@@ -37,7 +37,7 @@
       "sizes": "1179x2556",
       "type": "image/png",
       "platform": "ios",
-      "label": "CoffeeLite Home Screen"
+      "label": "Last Notes brewing screen"
     }
   ],
   "categories": [
@@ -49,7 +49,7 @@
   "related_applications": [
     {
       "platform": "ios",
-      "url": "https://testflight.apple.com/join/AZuAmmFb"
+      "url": "https://apps.apple.com/app/last-notes/id6742664033"
     }
   ]
 }

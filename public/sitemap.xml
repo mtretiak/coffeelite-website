@@ -10,18 +10,18 @@
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://last-notes-app-website.vercel.app/IMG_6412.png</image:loc>
-      <image:title>CoffeeLite Brewing Screen</image:title>
-      <image:caption>Monitor your coffee brewing with CoffeeLite</image:caption>
+      <image:title>Last Notes Brewing Screen</image:title>
+      <image:caption>Monitor your coffee brewing with Last Notes</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://last-notes-app-website.vercel.app/IMG_6413.png</image:loc>
-      <image:title>CoffeeLite Statistics Screen</image:title>
-      <image:caption>View your coffee consumption statistics with CoffeeLite</image:caption>
+      <image:title>Last Notes Statistics Screen</image:title>
+      <image:caption>View your coffee consumption statistics with Last Notes</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://last-notes-app-website.vercel.app/IMG_6414.png</image:loc>
-      <image:title>CoffeeLite Settings Screen</image:title>
-      <image:caption>Customize your CoffeeLite experience</image:caption>
+      <image:title>Last Notes Settings Screen</image:title>
+      <image:caption>Customize your Last Notes experience</image:caption>
     </image:image>
   </url>
 </urlset> 
