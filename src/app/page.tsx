@@ -50,14 +50,7 @@ export default function Home() {
           "Brew tracking - home and café brews with method, device, grind, dose, water, time, temp, rating",
           "Analytics - flavor profiles, roaster stats, brew history, origin map, price history, peak brew time",
           "Gear tracking, shareable cards, dark mode, iCloud photo backup"
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "ratingCount": "125",
-          "bestRating": "5",
-          "worstRating": "1"
-        }
+        ]
       },
       {
         "@type": "FAQPage",
