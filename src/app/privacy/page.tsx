@@ -87,8 +87,8 @@ export default function Privacy() {
             <section className="mb-12">
               <h2 className="text-2xl font-semibold mb-4">Contact</h2>
               <p className="text-secondary-600">
-                <a href="mailto:coffeeliteapp@gmail.com" className="text-primary-600 hover:text-primary-700">
-                  coffeeliteapp@gmail.com
+                <a href="mailto:lastnotesapp@gmail.com" className="text-primary-600 hover:text-primary-700">
+                  lastnotesapp@gmail.com
                 </a>
               </p>
             </section>

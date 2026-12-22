@@ -463,8 +463,8 @@ export default function Home() {
               <div className="flex flex-col gap-6">
                 <div>
                   <h3 className="text-xl font-semibold mb-2">Email Support</h3>
-                  <a href="mailto:coffeeliteapp@gmail.com" className="text-primary-900 hover:text-primary-950">
-                    coffeeliteapp@gmail.com
+                  <a href="mailto:lastnotesapp@gmail.com" className="text-primary-900 hover:text-primary-950">
+                    lastnotesapp@gmail.com
                   </a>
                 </div>
                 <div>
@@ -536,7 +536,7 @@ export default function Home() {
                     <a href="#faq" className="text-sm text-secondary-600 hover:text-primary-600">FAQ</a>
                   </li>
                   <li>
-                    <a href="mailto:coffeeliteapp@gmail.com" className="text-sm text-secondary-600 hover:text-primary-600">Contact</a>
+                    <a href="mailto:lastnotesapp@gmail.com" className="text-sm text-secondary-600 hover:text-primary-600">Contact</a>
                   </li>
                 </ul>
               </div>
