@@ -13,7 +13,6 @@ export default function Home() {
   const [isHeroImageLoading, setIsHeroImageLoading] = useState(true);
   const [isFeatureImageLoading, setIsFeatureImageLoading] = useState(true);
   const images = [
-    { src: '/IMG_6411.png', alt: 'CoffeeLite Home Screen' },
     { src: '/IMG_6412.png', alt: 'CoffeeLite Brewing Screen' },
     { src: '/IMG_6413.png', alt: 'CoffeeLite Statistics Screen' },
     { src: '/IMG_6414.png', alt: 'CoffeeLite Settings Screen' }
@@ -42,7 +41,7 @@ export default function Home() {
         },
         "screenshot": images.map(img => ({
           "@type": "ImageObject",
-          "url": `https://coffeelite-website-jlpu.vercel.app${img.src}`,
+          "url": `https://last-notes-app-website.vercel.app${img.src}`,
           "caption": img.alt
         })),
         "featureList": [

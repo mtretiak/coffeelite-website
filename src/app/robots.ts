@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/private/',
     },
-    sitemap: 'https://coffeelite-website-jlpu.vercel.app/sitemap.xml',
+    sitemap: 'https://last-notes-app-website.vercel.app/sitemap.xml',
   };
 } 

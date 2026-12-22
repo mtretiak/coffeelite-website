@@ -7,7 +7,7 @@ import { Analytics } from '@vercel/analytics/react';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://coffeelite-website-jlpu.vercel.app'),
+  metadataBase: new URL('https://last-notes-app-website.vercel.app'),
   title: 'Last Notes - Coffee Brewing Journal & Recipe Tracker for iOS',
   description: 'Track your coffee brewing recipes, save detailed parameters, and perfect your coffee making process. Log origins, flavor notes, and brewing methods in this simple iOS app for coffee enthusiasts.',
   keywords: 'coffee journal, coffee recipe tracker, coffee brewing app, coffee parameters, pour over coffee, V60 coffee, coffee brewing journal, coffee logging app, coffee tasting notes, coffee origin tracker',
@@ -27,14 +27,14 @@ export const metadata: Metadata = {
     description: 'Track your coffee brewing recipes, save detailed parameters, and perfect your coffee making process. From bean origins to brewing parameters, capture every detail.',
     type: 'website',
     locale: 'en_US',
-    url: 'https://coffeelite-website-jlpu.vercel.app',
+    url: 'https://last-notes-app-website.vercel.app',
     siteName: 'Last Notes',
     images: [
       {
-        url: '/IMG_6411.png',
+        url: '/share-preview.jpg',
         width: 1200,
         height: 630,
-        alt: 'CoffeeLite App - Coffee Brewing Journal and Recipe Tracker',
+        alt: 'Last Notes - Coffee Brewing Journal and Recipe Tracker',
       }
     ],
   },
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     description: 'Track your coffee brewing recipes and perfect your coffee making process. Log origins, parameters, and flavor notes.',
     site: '@lastnotes',
     creator: '@lastnotes',
-    images: ['/IMG_6411.png'],
+    images: ['/share-preview.jpg'],
   },
   icons: {
     icon: [
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: 'https://coffeelite-website-jlpu.vercel.app',
+    canonical: './',
   },
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || '',
@@ -102,7 +102,7 @@ export const metadata: Metadata = {
     statusBarStyle: 'default',
   },
   other: {
-    'apple-itunes-app': 'app-id=yourAppID',
+    'apple-itunes-app': 'app-id=6742664033',
   },
 };
 
@@ -136,8 +136,8 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Organization",
               "name": "Last Notes",
-              "url": "https://coffeelite-website-jlpu.vercel.app",
-              "logo": "https://coffeelite-website-jlpu.vercel.app/coffee-icon.png",
+              "url": "https://last-notes-app-website.vercel.app",
+              "logo": "https://last-notes-app-website.vercel.app/coffee-icon.png",
               "sameAs": [
                 "https://www.instagram.com/lastnotesapp/"
               ]

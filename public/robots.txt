@@ -16,4 +16,4 @@ Allow: /*.gif
 Allow: /*.svg
 
 # Sitemap
-Sitemap: https://coffeelite-website-jlpu.vercel.app/sitemap.xml 
+Sitemap: https://last-notes-app-website.vercel.app/sitemap.xml 

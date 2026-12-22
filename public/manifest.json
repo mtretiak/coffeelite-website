@@ -33,14 +33,18 @@
   ],
   "screenshots": [
     {
-      "src": "/IMG_6411.png",
-      "sizes": "1170x2532",
+      "src": "/IMG_6412.png",
+      "sizes": "1179x2556",
       "type": "image/png",
       "platform": "ios",
       "label": "CoffeeLite Home Screen"
     }
   ],
-  "categories": ["lifestyle", "food", "health"],
+  "categories": [
+    "lifestyle",
+    "food",
+    "health"
+  ],
   "prefer_related_applications": true,
   "related_applications": [
     {
@@ -48,4 +52,4 @@
       "url": "https://testflight.apple.com/join/AZuAmmFb"
     }
   ]
-} 
+}
